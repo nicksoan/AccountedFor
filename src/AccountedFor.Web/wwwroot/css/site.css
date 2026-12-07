@@ -356,7 +356,7 @@ pre { margin: .3em 0; white-space: pre-wrap; font: inherit; }
 .cutscene-slide:focus { outline: none; }
 .cutscene-slide p { margin: .75rem 0 0; }
 .cutscene-slide strong { color: #ffff55; }
-.teletext-art { margin: 1rem 0; background: #151d80; text-align: center; color: #fff; overflow: hidden; border: 1px solid #626eba; }
+.cutscene-art { margin: 1rem 0; background: #151d80; text-align: center; color: #fff; overflow: hidden; border: 1px solid #626eba; }
 .shop-sign { background: #ffff55; color: #080b48; padding: .5rem; letter-spacing: .15em; border-bottom: .4rem solid #00d9d9; }
 .shop-window { display: flex; align-items: end; justify-content: space-around; min-height: 10rem; padding: 1.5rem; line-height: 1; background: repeating-linear-gradient(90deg, transparent 0, transparent 24%, #ffffff08 25%, transparent 26%); }
 .customer { color: #00ffff; text-shadow: 0 0 .8rem #00ffff77; }

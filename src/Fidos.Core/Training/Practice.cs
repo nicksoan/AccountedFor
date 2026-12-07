@@ -15,7 +15,7 @@ public static class PracticeCatalog
             SystemAccounts.Capital, "Owner's capital is the owner's stake in the business. The investment increases that stake, so credit Capital.",
             100),
         new("First sale", "A customer buys goods for £25 and pays by bank transfer right away. Ignore VAT in this example.",
-            SystemAccounts.Bank, "The money arrives in the bank. Bank is an asset, and a debit increases an asset.",
+            SystemAccounts.Bank, "The bank balance is an asset. A debit increases its GL record to reflect the payment received; the journal itself does not move money.",
             "4000", "The business has earned sales income. A credit increases income, so credit Sales.",
             25),
         new("Buy office supplies", "The business spends £10 from the bank on office supplies it uses straight away.",

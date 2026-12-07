@@ -56,11 +56,19 @@ penalty. These example entries never touch your main sandbox books, and your mis
 progress is saved when you leave. The other lessons use your main sandbox books.
 
 Choose **Try the Sale** in the Level 2 briefing for an interactive animated rehearsal:
-follow a £25 customer payment into the bank, choose GL **1000 Bank** and enter the debit,
+follow a £25 customer payment into the bank, choose **1000 Bank balance (GL)** and enter the debit,
 then choose **4000 Sales** and enter the matching credit. The story checks each entry
 before continuing and shows your balanced T-accounts. Replay starts a fresh rehearsal;
 it does not post to saved books or count toward the practice missions. Reduced-motion
 preferences are respected, and the story waits for you at every step.
+
+The story distinguishes a real-world bank account (money held at a bank) from a GL
+account (a bookkeeping category). **1000 Bank balance (GL)** represents that bank
+balance and is labelled **1000 Bank** elsewhere in FIDOS; 1000 is an internal code,
+not a real bank account number. **4000 Sales** records income, not another pot of
+money: the sale's debit and credit describe one payment, not a transfer from Bank
+to Sales. A journal records an event; it does not move money. FIDOS is fictional
+and has no connection to a real bank.
 
 The guide links to relevant screens and back to the briefing. It retains the selected
 lesson when it is completed, with a link to the next current lesson. Use the main menu

@@ -77,7 +77,7 @@
                     index = 1;
                     render();
                     forms[0].querySelector(".cutscene-feedback").textContent =
-                        "Record the Bank debit before completing the Sales credit.";
+                        "Record the Bank balance (GL) debit before completing the Sales credit.";
                     return;
                 }
                 for (const entrySide of ["debit", "credit"]) {
